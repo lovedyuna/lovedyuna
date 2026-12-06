@@ -105,7 +105,7 @@ My main account is private, so I created this little corner of the internet to s
 
   <br/><br/>
 
-  <img width="75%" src="https://github-readme-stats.vercel.app/api?username=lovedyuna&show_icons=true&bg_color=161019&title_color=F5B5CF&text_color=E8D5DF&icon_color=E88CB5&border_color=78465F&border_radius=15&hide_rank=true&custom_title=My%20little%20coding%20journey"/>
+  <img width="75%" src="https://github-stats-extended.vercel.app/api?username=lovedyuna&show_icons=true&bg_color=161019&title_color=F5B5CF&text_color=E8D5DF&icon_color=E88CB5&border_color=78465F&border_radius=15&hide_rank=true&custom_title=My%20coding%20journey"/>
 
   <br/><br/>
 
