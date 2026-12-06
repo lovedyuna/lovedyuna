@@ -72,9 +72,9 @@ My main account is private, so I created this little corner of the internet to s
 ![Qt](https://img.shields.io/badge/Qt-F5B5CF?style=for-the-badge&logo=qt&logoColor=783D59)
 ![React](https://img.shields.io/badge/React-F5B5CF?style=for-the-badge&logo=react&logoColor=783D59)
 ![Node.js](https://img.shields.io/badge/Node.js-F5B5CF?style=for-the-badge&logo=nodedotjs&logoColor=783D59)
-![CSS](https://img.shields.io/badge/CSS-F5B5CF?style=for-the-badge)
 ![Tailwind](https://img.shields.io/badge/Tailwind-F5B5CF?style=for-the-badge&logo=tailwindcss&logoColor=783D59)
 ![GraphQL](https://img.shields.io/badge/GraphQL-F5B5CF?style=for-the-badge&logo=graphql&logoColor=783D59)
+![CSS](https://img.shields.io/badge/CSS-F5B5CF?style=for-the-badge)
 ![Dear ImGui](https://img.shields.io/badge/Dear_ImGui-F5B5CF?style=for-the-badge)
 
 #### ✧ Databases & infrastructure
